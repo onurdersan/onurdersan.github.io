@@ -54,5 +54,6 @@ export interface Publication {
 export interface SkillGroup {
   id: string;
   title: LocalizedText;
+  summary: LocalizedText;
   items: LocalizedText[];
 }

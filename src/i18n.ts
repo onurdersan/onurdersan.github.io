@@ -31,12 +31,9 @@ const tr = {
     'Tüm kayıtlar ORCID (0000-0002-8152-3043) ve CrossRef künyelerine dayanır.',
   'publications.doiLabel': 'DOI',
   'vitae.competencies': 'Araştırma ve Teknik Yetkinlikler',
-  'footer.disclaimerTitle': 'Tıbbi Sorumluluk Reddi',
   'footer.disclaimerText':
-    'Bu sitede yer alan akademik bilgiler ve bağlantısı sunulan yazılım/hesaplama araçları yalnızca sağlık profesyonelleri ile bilimsel ve eğitsel referans amaçlıdır; hasta muayenesi, tıbbi tanı veya tedavi kararının yerine geçmez. Bu site üzerinden hasta kabulü, randevu veya çevrimiçi tıbbi danışmanlık hizmeti sunulmamaktadır.',
-  'footer.privacy':
-    'Çerez, Google Analytics veya üçüncü taraf izleyici kullanılmaz.',
-  'footer.contact': 'İletişim',
+    'Yalnızca sağlık profesyonelleri ile bilimsel ve eğitsel referans içindir; tıbbi tanı, tedavi veya hekim muayenesi yerine geçmez ve bu site üzerinden danışmanlık ya da randevu sunulmaz.',
+  'footer.privacy': 'Çerez ve üçüncü taraf izleyici kullanılmaz.',
   'footer.top': 'Yukarı çık',
 };
 
@@ -73,11 +70,9 @@ const en: Record<TranslationKey, string> = {
     'Records verified against ORCID (0000-0002-8152-3043) and CrossRef metadata.',
   'publications.doiLabel': 'DOI',
   'vitae.competencies': 'Research & Technical Competencies',
-  'footer.disclaimerTitle': 'Medical Disclaimer',
   'footer.disclaimerText':
-    'The academic information and linked software or reference calculators on this site are intended strictly for healthcare professionals and educational or research reference; they do not replace clinical examination, diagnosis, or medical treatment. No patient consultation or appointment services are offered through this website.',
-  'footer.privacy': 'Zero cookies, analytics, or third-party trackers.',
-  'footer.contact': 'Contact',
+    'For healthcare professionals and scientific or educational reference only; does not replace medical examination, diagnosis, or treatment, and no patient consultation or appointments are offered.',
+  'footer.privacy': 'No cookies or third-party trackers.',
   'footer.top': 'Back to top',
 };
 

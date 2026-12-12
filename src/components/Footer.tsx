@@ -7,25 +7,21 @@ interface FooterProps {
 
 export default function Footer({ lang }: FooterProps) {
   return (
-    <footer className="border-t border-[var(--line)] bg-[var(--surface)]">
-      <div className="mx-auto max-w-5xl space-y-6 px-5 py-10 sm:px-8">
-        <div className="space-y-1.5">
-          <p className="text-sm font-semibold text-[var(--fg)]">
-            {t(lang, 'footer.disclaimerTitle')}
-          </p>
-          <p className="max-w-[75ch] text-sm leading-relaxed text-[var(--muted)]">
-            {t(lang, 'footer.disclaimerText')}
-          </p>
-        </div>
+    <footer className="border-t border-[var(--line)]">
+      <div className="mx-auto max-w-5xl space-y-2 px-5 py-5 text-xs text-[var(--muted)] sm:px-8">
+        <p className="max-w-[92ch] leading-relaxed">
+          {t(lang, 'footer.disclaimerText')}
+        </p>
 
-        <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--line)] pt-5 text-sm text-[var(--muted)]">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>{t(lang, 'footer.privacy')}</span>
+            <span aria-hidden="true">·</span>
             <a
               href="mailto:info@dijitalpediatri.com"
               className="inline-flex min-h-11 items-center text-[var(--accent)] hover:underline"
             >
-              {t(lang, 'footer.contact')}: info@dijitalpediatri.com
+              info@dijitalpediatri.com
             </a>
           </div>
 

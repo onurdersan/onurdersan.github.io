@@ -20,23 +20,28 @@ export default function VitaeSection({ lang }: VitaeSectionProps) {
         {t(lang, 'vitae.competencies')}
       </h2>
 
-      <div className="grid grid-cols-1 gap-8 border-t border-[var(--line)] pt-7 sm:grid-cols-2 lg:gap-10">
+      <div className="grid grid-cols-1 gap-x-10 gap-y-8 border-t border-[var(--line)] pt-7 md:grid-cols-2">
         {SKILL_GROUPS.map((group) => (
-          <div key={group.id} className="space-y-2.5">
-            <h3 className="font-sans text-sm font-semibold text-[var(--fg)]">
-              {group.title[lang]}
-            </h3>
+          <article key={group.id} className="space-y-3">
+            <div className="space-y-1">
+              <h3 className="font-sans text-base font-semibold text-[var(--fg)]">
+                {group.title[lang]}
+              </h3>
+              <p className="max-w-[54ch] text-sm leading-relaxed text-[var(--muted)]">
+                {group.summary[lang]}
+              </p>
+            </div>
             <ul className="flex flex-wrap gap-2">
               {group.items.map((item) => (
                 <li
                   key={item.en}
-                  className="rounded-md border border-[var(--line)] bg-[var(--surface)] px-3 py-1.5 text-sm text-[var(--muted)]"
+                  className="rounded-md border border-[var(--line)] bg-[var(--surface)] px-3 py-1.5 text-sm text-[var(--fg)]/90"
                 >
                   {item[lang]}
                 </li>
               ))}
             </ul>
-          </div>
+          </article>
         ))}
       </div>
     </section>
