@@ -17,41 +17,34 @@ export default function Header({
 }: HeaderProps) {
   return (
     <header className="sticky top-0 z-30 border-b border-[var(--line)] bg-[color-mix(in_srgb,var(--bg)_88%,transparent)] backdrop-blur-md">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 py-2.5 sm:px-8">
-        <a
-          href="#top"
-          className="inline-flex min-h-11 items-center font-serif text-lg font-medium tracking-[-0.015em] text-[var(--fg)] transition-colors hover:text-[var(--accent)]"
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-2 sm:px-8">
+        <nav
+          aria-label={t(lang, 'nav.label')}
+          className="-ml-3 flex flex-wrap items-center gap-0.5 sm:gap-1"
         >
-          {t(lang, 'brand.name')}
-        </a>
-
-        <div className="flex flex-wrap items-center gap-1 sm:gap-2">
-          <nav
-            aria-label={t(lang, 'nav.label')}
-            className="flex flex-wrap items-center gap-0.5 sm:gap-1"
+          <a
+            href="#software"
+            className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
           >
-            <a
-              href="#software"
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
-            >
-              {t(lang, 'nav.software')}
-            </a>
-            <a
-              href="#publications"
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
-            >
-              {t(lang, 'nav.publications')}
-            </a>
-            <a
-              href="#competencies"
-              className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
-            >
-              {t(lang, 'nav.competencies')}
-            </a>
-          </nav>
+            {t(lang, 'nav.software')}
+          </a>
+          <a
+            href="#publications"
+            className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
+          >
+            {t(lang, 'nav.publications')}
+          </a>
+          <a
+            href="#competencies"
+            className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
+          >
+            {t(lang, 'nav.competencies')}
+          </a>
+        </nav>
 
+        <div className="flex items-center gap-1 sm:gap-2">
           <div
-            className="flex items-center sm:border-l sm:border-[var(--line)] sm:pl-2"
+            className="flex items-center"
             role="group"
             aria-label={t(lang, 'lang.label')}
           >

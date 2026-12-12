@@ -1,11 +1,10 @@
 import { Lang } from './types/portfolio';
 
 const tr = {
-  'meta.title': 'Uzm. Dr. Derşan Onur · Çocuk Sağlığı ve Hastalıkları Uzmanı',
+  'meta.title': 'Derşan Onur · Çocuk Sağlığı ve Hastalıkları Uzmanı',
   'meta.description':
-    'Uzm. Dr. Derşan Onur — Çocuk Sağlığı ve Hastalıkları Uzmanı, SBÜ İzmir Tepecik Eğitim ve Araştırma Hastanesi. Pediatri, tıp bilişimi, pediatrik palyatif bakım ve akademik yayınlar.',
+    'Derşan Onur — Çocuk Sağlığı ve Hastalıkları Uzmanı, SBÜ İzmir Tepecik Eğitim ve Araştırma Hastanesi. Pediatri, tıp bilişimi, pediatrik palyatif bakım ve akademik yayınlar.',
   'skip.content': 'Ana içeriğe atla',
-  'brand.name': 'Uzm. Dr. Derşan Onur',
   'nav.label': 'Ana gezinme',
   'nav.software': 'Açık Araçlar',
   'nav.publications': 'Yayınlar',
@@ -13,14 +12,14 @@ const tr = {
   'lang.label': 'Dil seçimi',
   'theme.toDark': 'Koyu temaya geç',
   'theme.toLight': 'Açık temaya geç',
-  'hero.name': 'Uzm. Dr. Derşan Onur',
+  'hero.name': 'Derşan Onur',
   'hero.role': 'Çocuk Sağlığı ve Hastalıkları Uzmanı',
   'hero.institution':
     'Sağlık Bilimleri Üniversitesi İzmir Tepecik Eğitim ve Araştırma Hastanesi',
   'hero.location': 'İzmir, Türkiye',
   'hero.interestsHeading': 'Araştırma alanları',
   'hero.linksHeading': 'Akademik profiller ve iletişim',
-  'hero.avatarAlt': 'Uzm. Dr. Derşan Onur portre fotoğrafı',
+  'hero.avatarAlt': 'Derşan Onur portre fotoğrafı',
   'software.heading': 'Klinik Bilişim ve Açık Araçlar',
   'software.basisLabel': 'Dayanak:',
   'publications.heading': 'Hakemli Yayınlar',
@@ -44,11 +43,10 @@ const tr = {
 export type TranslationKey = keyof typeof tr;
 
 const en: Record<TranslationKey, string> = {
-  'meta.title': 'Derşan Onur, M.D. · Pediatrician',
+  'meta.title': 'Derşan Onur · Pediatrician',
   'meta.description':
-    'Derşan Onur, M.D. — Pediatrician (Specialist in Pediatrics), University of Health Sciences, İzmir Tepecik Training and Research Hospital. Medical informatics, pediatric palliative care, and peer-reviewed publications.',
+    'Derşan Onur — Pediatrician (Specialist in Pediatrics), University of Health Sciences, İzmir Tepecik Training and Research Hospital. Medical informatics, pediatric palliative care, and peer-reviewed publications.',
   'skip.content': 'Skip to main content',
-  'brand.name': 'Derşan Onur, M.D.',
   'nav.label': 'Primary navigation',
   'nav.software': 'Open Tools',
   'nav.publications': 'Publications',
@@ -56,14 +54,14 @@ const en: Record<TranslationKey, string> = {
   'lang.label': 'Language switcher',
   'theme.toDark': 'Switch to dark theme',
   'theme.toLight': 'Switch to light theme',
-  'hero.name': 'Derşan Onur, M.D.',
+  'hero.name': 'Derşan Onur',
   'hero.role': 'Pediatrician (Specialist in Pediatrics)',
   'hero.institution':
     'University of Health Sciences, İzmir Tepecik Training and Research Hospital',
   'hero.location': 'İzmir, Türkiye',
   'hero.interestsHeading': 'Research areas',
   'hero.linksHeading': 'Academic profiles and contact',
-  'hero.avatarAlt': 'Portrait of Derşan Onur, M.D.',
+  'hero.avatarAlt': 'Portrait of Derşan Onur',
   'software.heading': 'Clinical Informatics & Open Tools',
   'software.basisLabel': 'Basis:',
   'publications.heading': 'Peer-Reviewed Publications',
