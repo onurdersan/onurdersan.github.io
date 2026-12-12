@@ -9,7 +9,7 @@ const tr = {
   'nav.label': 'Ana gezinme',
   'nav.software': 'Açık Araçlar',
   'nav.publications': 'Yayınlar',
-  'nav.vitae': 'Özgeçmiş',
+  'nav.competencies': 'Yetkinlikler',
   'lang.label': 'Dil seçimi',
   'theme.toDark': 'Koyu temaya geç',
   'theme.toLight': 'Açık temaya geç',
@@ -18,8 +18,6 @@ const tr = {
   'hero.institution':
     'Sağlık Bilimleri Üniversitesi İzmir Tepecik Eğitim ve Araştırma Hastanesi',
   'hero.location': 'İzmir, Türkiye',
-  'hero.bio':
-    'Çocuk sağlığı ve hastalıkları klinik pratiğini tıp bilişimi, pediatrik palyatif bakım, çocuk acil ve açıklanabilir yapay zekâ araştırmalarıyla birleştiriyorum. Klinik karar süreçleri için yayımlanmış kılavuzlara izlenebilir açık web araçları geliştiriyorum.',
   'hero.interestsHeading': 'Araştırma alanları',
   'hero.linksHeading': 'Akademik profiller ve iletişim',
   'hero.avatarAlt': 'Uzm. Dr. Derşan Onur portre fotoğrafı',
@@ -33,11 +31,6 @@ const tr = {
   'publications.orcidNote':
     'Tüm kayıtlar ORCID (0000-0002-8152-3043) ve CrossRef künyelerine dayanır.',
   'publications.doiLabel': 'DOI',
-  'vitae.heading': 'Özgeçmiş ve Akademik Görevler',
-  'vitae.appointments': 'Klinik Görevler',
-  'vitae.education': 'Eğitim',
-  'vitae.peerReview': 'Dergi Hakemliği',
-  'vitae.peerReviewNote': 'ORCID üzerinden doğrulanmış hakemlik kayıtları',
   'vitae.competencies': 'Araştırma ve Teknik Yetkinlikler',
   'footer.disclaimerTitle': 'Tıbbi Sorumluluk Reddi',
   'footer.disclaimerText':
@@ -59,7 +52,7 @@ const en: Record<TranslationKey, string> = {
   'nav.label': 'Primary navigation',
   'nav.software': 'Open Tools',
   'nav.publications': 'Publications',
-  'nav.vitae': 'Vitae',
+  'nav.competencies': 'Competencies',
   'lang.label': 'Language switcher',
   'theme.toDark': 'Switch to dark theme',
   'theme.toLight': 'Switch to light theme',
@@ -68,8 +61,6 @@ const en: Record<TranslationKey, string> = {
   'hero.institution':
     'University of Health Sciences, İzmir Tepecik Training and Research Hospital',
   'hero.location': 'İzmir, Türkiye',
-  'hero.bio':
-    'Pediatrician combining clinical child healthcare with research in medical informatics, pediatric palliative care, pediatric emergency medicine, and explainable AI. I build open web tools traceable to published clinical guidelines.',
   'hero.interestsHeading': 'Research areas',
   'hero.linksHeading': 'Academic profiles and contact',
   'hero.avatarAlt': 'Portrait of Derşan Onur, M.D.',
@@ -83,11 +74,6 @@ const en: Record<TranslationKey, string> = {
   'publications.orcidNote':
     'Records verified against ORCID (0000-0002-8152-3043) and CrossRef metadata.',
   'publications.doiLabel': 'DOI',
-  'vitae.heading': 'Vitae & Academic Service',
-  'vitae.appointments': 'Clinical Appointments',
-  'vitae.education': 'Education',
-  'vitae.peerReview': 'Journal Peer Review',
-  'vitae.peerReviewNote': 'Peer-review service verified via ORCID',
   'vitae.competencies': 'Research & Technical Competencies',
   'footer.disclaimerTitle': 'Medical Disclaimer',
   'footer.disclaimerText':

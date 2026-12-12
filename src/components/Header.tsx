@@ -43,10 +43,10 @@ export default function Header({
               {t(lang, 'nav.publications')}
             </a>
             <a
-              href="#vitae"
+              href="#competencies"
               className="inline-flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-[var(--muted)] transition-colors hover:text-[var(--fg)]"
             >
-              {t(lang, 'nav.vitae')}
+              {t(lang, 'nav.competencies')}
             </a>
           </nav>
 

@@ -51,20 +51,6 @@ export interface Publication {
   doi: string;
 }
 
-export interface TimelineEntry {
-  id: string;
-  period: LocalizedText;
-  role: LocalizedText;
-  institution: LocalizedText;
-  href?: string;
-}
-
-export interface PeerReviewJournal {
-  id: string;
-  name: string;
-  issn: string;
-}
-
 export interface SkillGroup {
   id: string;
   title: LocalizedText;

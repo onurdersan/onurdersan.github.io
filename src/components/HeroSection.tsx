@@ -27,10 +27,6 @@ export default function HeroSection({ lang }: HeroSectionProps) {
             </p>
           </div>
 
-          <p className="max-w-[66ch] text-base leading-relaxed text-[var(--fg)]/90 sm:text-[1.0625rem]">
-            {t(lang, 'hero.bio')}
-          </p>
-
           <ul
             aria-label={t(lang, 'hero.interestsHeading')}
             className="flex flex-wrap gap-2"
