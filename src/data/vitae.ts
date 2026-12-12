@@ -70,12 +70,12 @@ export const SKILL_GROUPS: SkillGroup[] = [
     },
     items: [
       { tr: 'R', en: 'R' },
-      { tr: 'Python', en: 'Python' },
       { tr: 'jamovi', en: 'jamovi' },
+      { tr: 'Python', en: 'Python' },
       { tr: 'IBM SPSS', en: 'IBM SPSS' },
       {
-        tr: 'G*Power (Güç ve Örneklem Analizi)',
-        en: 'G*Power (Power & Sample Size Analysis)',
+        tr: 'Güç ve Örneklem Analizi',
+        en: 'Power & Sample Size Analysis',
       },
       {
         tr: 'Çok Değişkenli Regresyon ve Sağkalım Analizi',
