@@ -1,29 +1,93 @@
- <!doctype html>
-<html lang="en">
+<!doctype html>
+<html lang="tr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title><%- metaTitle %></title>
+    <title>Derşan Onur · Çocuk Sağlığı ve Hastalıkları Uzmanı</title>
+    <meta
+      name="description"
+      content="Derşan Onur — Çocuk Sağlığı ve Hastalıkları Uzmanı, SBÜ İzmir Tepecik Eğitim ve Araştırma Hastanesi. Pediatri, tıp bilişimi, pediatrik palyatif bakım ve akademik yayınlar."
+    />
+    <meta name="theme-color" content="#f6f8f7" />
+    <link rel="canonical" href="https://onurdersan.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-    <meta property="title" content="<%- metaTitle %>" />
-    <meta name="description" content="<%- metaDescription %>" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://onurdersan.github.io/" />
+    <meta
+      property="og:title"
+      content="Derşan Onur · Çocuk Sağlığı ve Hastalıkları Uzmanı"
+    />
+    <meta
+      property="og:description"
+      content="Pediatri, tıp bilişimi, açıklanabilir yapay zekâ ve pediatrik palyatif bakım alanlarında akademik yayınlar ve açık klinik referans araçları."
+    />
+    <meta
+      property="og:image"
+      content="https://onurdersan.github.io/avatar.jpg"
+    />
 
-    <meta itemprop="name" content="<%- metaTitle %>" />
-    <meta itemprop="description" content="<%- metaDescription %>" />
-    <meta itemprop="image" content="<%- metaImageURL %>" />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Derşan Onur · Çocuk Sağlığı ve Hastalıkları Uzmanı"
+    />
+    <meta
+      name="twitter:description"
+      content="Pediatri, tıp bilişimi, açıklanabilir yapay zekâ ve pediatrik palyatif bakım alanlarında akademik yayınlar ve açık klinik referans araçları."
+    />
+    <meta
+      name="twitter:image"
+      content="https://onurdersan.github.io/avatar.jpg"
+    />
 
-    <meta property="og:title" content="<%- metaTitle %>" />
-    <meta property="og:description" content="<%- metaDescription %>" />
-    <meta property="og:image" content="<%- metaImageURL %>" />
-    <meta property="og:image:secure_url" content="<%- metaImageURL %>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    />
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="<%- metaTitle %>" />
-    <meta name="twitter:description" content="<%- metaDescription %>" />
-    <meta name="twitter:image" content="<%- metaImageURL %>" />
-    <%- googleAnalyticsScript %>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Derşan Onur",
+        "jobTitle": "Pediatrician",
+        "url": "https://onurdersan.github.io/",
+        "image": "https://onurdersan.github.io/avatar.jpg",
+        "email": "mailto:info@dijitalpediatri.com",
+        "affiliation": {
+          "@type": "Hospital",
+          "name": "University of Health Sciences, İzmir Tepecik Training and Research Hospital",
+          "url": "https://tepecikeah.saglik.gov.tr/"
+        },
+        "sameAs": [
+          "https://orcid.org/0000-0002-8152-3043",
+          "https://www.scopus.com/authid/detail.uri?authorId=59216263700",
+          "https://www.researchgate.net/profile/dersan-onur",
+          "https://github.com/onurdersan",
+          "https://www.linkedin.com/in/dersanonur",
+          "https://x.com/dersanonur"
+        ]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem('do-theme');
+          var theme =
+            saved === 'dark' || saved === 'light'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (_) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
